@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="&#x523B;&#x5947;&#x9274;&#x8D4F;&#x5BB6;" />
+  <title>&#x4E8C;&#x4E03;&#x5E74;&#x51AC;&#x5B63;&#x52A8;&#x753B;&#x89C2;&#x770B;</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">&#x4E8C;&#x4E03;&#x5E74;&#x51AC;&#x5B63;&#x52A8;&#x753B;&#x89C2;&#x770B;</h1>
+<p class="author">&#x523B;&#x5947;&#x9274;&#x8D4F;&#x5BB6;</p>
+<p class="date">&#x6700;&#x540E;&#x66F4;&#x65B0;&#x4E8E;2026&#x5E74;12&#x6708;20&#x65E5;</p>
+</header>
+<h2 id="&#x65E5;&#x672C;&#x7535;&#x89C6;&#x52A8;&#x753B;">&#x65E5;&#x672C;&#x7535;&#x89C6;&#x52A8;&#x753B;</h2>
+<h3 id="&#x5F53;&#x5B63;&#x8FFD;&#x756A;">&#x5F53;&#x5B63;&#x8FFD;&#x756A;</h3>
+<ul>
+<li>&#x9B42;&#x73AF;&#xFF0F;&#x30B9;&#x30D4;&#x30EA;&#x30C3;&#x30C8;&#x30B5;&#x30FC;&#x30AF;&#x30EB;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x6C34;&#x4E0A;&#x609F;&#x5FD7;&#xFF08;&#x5C11;&#x5E74;&#x753B;&#x5831;&#x793E;&#x300C;&#x30E4;&#x30F3;&#x30B0;&#x30AD;&#x30F3;&#x30B0;&#x30A2;&#x30EF;&#x30FC;&#x30BA;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;NAGOMI&#xD7;EOTA</li>
+</ul></li>
+<li>&#x72FC;&#x4E0E;&#x9999;&#x8F9B;&#x6599; MERCHANT MEETS THE WISE WOLF &#x7B2C;2&#x671F;&#xFF0F;&#x72FC;&#x3068;&#x9999;&#x8F9B;&#x6599; MERCHANT
+MEETS THE WISE WOLF &#x7B2C;2&#x671F;
+<ul>
+<li>&#x8F7B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x652F;&#x5009;&#x51CD;&#x7802;&#xFF08;&#x96FB;&#x6483;&#x6587;&#x5EAB;&#xFF0F;KADOKAWA&#x520A;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;Passione</li>
+</ul></li>
+<li>&#x5386;&#x53F2;&#x4E4B;&#x773C;&#xFF0F;&#x30D2;&#x30B9;&#x30C8;&#x30EA;&#x30A8;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x5CA9;&#x660E;&#x5747;&#xFF08;&#x8B1B;&#x8AC7;&#x793E;&#x300C;&#x6708;&#x520A;&#x30A2;&#x30D5;&#x30BF;&#x30CC;&#x30FC;&#x30F3;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;LIDENFILMS</li>
+</ul></li>
+<li>&#x542F;&#x7A0B;&#x7684;&#x9B54;&#x738B;&#x57CE;&#xFF0F;&#x3059;&#x3060;&#x3061;&#x306E;&#x9B54;&#x738B;&#x57CE;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x68EE;&#x4E0B;&#x771F;&#xFF08;&#x8B1B;&#x8AC7;&#x793E;&#x300C;&#x6708;&#x520A;&#x5C11;&#x5E74;&#x30DE;&#x30AC;&#x30B8;&#x30F3;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;project No.9</li>
+</ul></li>
+</ul>
+<h3 id="&#x6709;&#x673A;&#x4F1A;&#x4F1A;&#x770B;&#x5B8C;&#x7684;&#x4F5C;&#x54C1;">&#x6709;&#x673A;&#x4F1A;&#x4F1A;&#x770B;&#x5B8C;&#x7684;&#x4F5C;&#x54C1;</h3>
+<ul>
+<li>&#x5E73;&#x5C4B;&#x6162;&#x751F;&#x6D3B;&#xFF0F;&#x3072;&#x3089;&#x3084;&#x3059;&#x307F;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x771F;&#x9020;&#x572D;&#x4F0D;&#xFF08;&#x5C0F;&#x5B66;&#x9928;&#x300C;&#x9031;&#x520A;&#x30D3;&#x30C3;&#x30B0;&#x30B3;&#x30DF;&#x30C3;&#x30AF;&#x30B9;&#x30D4;&#x30EA;&#x30C3;&#x30C4;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;Production +h.</li>
+</ul></li>
+<li>&#x6211;&#x4E0E;&#x60A0;&#x5144;&#xFF01;&#xFF0F;&#x4FFA;&#x3068;&#x60A0;&#x5144;&#xFF01;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x4E2D;&#x5C71;&#x5E78;&#xFF08;&#x30B9;&#x30AF;&#x30A6;&#x30A7;&#x30A2;&#x30FB;&#x30A8;&#x30CB;&#x30C3;&#x30AF;&#x30B9;&#x300C;&#x30AC;&#x30F3;&#x30AC;&#x30F3;BLiss&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x30B9;&#x30BF;&#x30B8;&#x30AA;&#x96F2;&#x96C0;</li>
+</ul></li>
+<li>&#x4E0E;&#x53EF;&#x7231;&#x5251;&#x5723;&#x5973;&#x5E08;&#x5085;&#x7684;&#x5E78;&#x798F;&#x540C;&#x5C45;&#x751F;&#x6D3B;&#xFF0F;&#x540C;&#x5C45;&#x3057;&#x3066;&#x3044;&#x308B;&#x5263;&#x8056;&#x306E;&#x5973;&#x5E2B;&#x5320;&#x304C;&#x53EF;&#x611B;&#x3059;&#x304E;&#x3066;&#x6BCE;&#x65E5;&#x5E78;&#x305B;&#x3067;&#x3059;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x30B1;&#x30F3;&#x30CE;&#x30B8;&#xFF0F;&#x6F2B;&#x753B;&#xFF1A;R_&#x308A;&#x3093;&#x3054;&#xFF08;KADOKAWA&#x300C;WebComic&#x30A2;&#x30D1;&#x30F3;&#x30C0;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;Wolfsbane&#xD7;LIGHTBOX</li>
+</ul></li>
+<li>&#x7528;&#x9505;&#x5B50;&#x6321;&#x5B50;&#x5F39;&#x7684;&#x540C;&#x65F6;&#xFF0F;&#x934B;&#x306B;&#x5F3E;&#x4E38;&#x3092;&#x53D7;&#x3051;&#x306A;&#x304C;&#x3089;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x9752;&#x6728;&#x6F64;&#x592A;&#x6717;&#xFF0F;&#x4F5C;&#x753B;&#xFF1A;&#x68EE;&#x5C71;&#x614E;&#xFF08;KADOKAWA&#x300C;&#x30B3;&#x30DF;&#x30C3;&#x30AF;Newtype&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;J.C.STAFF</li>
+</ul></li>
+<li>&#x5728;&#x610F;&#x7684;&#x4EBA;&#x4E0D;&#x662F;&#x4ED6;&#xFF0F;&#x6C17;&#x306B;&#x306A;&#x3063;&#x3066;&#x308B;&#x4EBA;&#x304C;&#x7537;&#x3058;&#x3083;&#x306A;&#x304B;&#x3063;&#x305F;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x65B0;&#x4E95;&#x3059;&#x307F;&#x3053;&#xFF08;KADOKAWA&#x300C;&#x30AD;&#x30C8;&#x30E9;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;CloverWorks</li>
+</ul></li>
+</ul>
+<h3
+id="&#x6709;&#x5174;&#x8DA3;&#x770B;&#x4E00;&#x4E0B;&#x7B2C;&#x4E00;&#x96C6;&#x518D;&#x51B3;&#x5B9A;&#x770B;&#x4E0D;&#x770B;&#x7684;&#x4F5C;&#x54C1;">&#x6709;&#x5174;&#x8DA3;&#x770B;&#x4E00;&#x4E0B;&#x7B2C;&#x4E00;&#x96C6;&#x518D;&#x51B3;&#x5B9A;&#x770B;&#x4E0D;&#x770B;&#x7684;&#x4F5C;&#x54C1;</h3>
+<ul>
+<li>BanG Dream! MyGO!!!!! // Ave Mujica
+<ul>
+<li>&#x539F;&#x521B;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x30D6;&#x30B7;&#x30ED;&#x30FC;&#x30C9;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x30CB;&#x30C1;&#x30AB;&#x30E9;&#x30A4;&#x30F3;</li>
+</ul></li>
+<li>&#x7EE7;&#x627F;&#x98CE;&#x4E4B;&#x4EBA;&#xFF0F;&#x98A8;&#x3092;&#x7D99;&#x3050;&#x3082;&#x306E;
+<ul>
+<li>&#x539F;&#x521B;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x30A2;&#x30CB;&#x30D7;&#x30EC;&#x30C3;&#x30AF;&#x30B9;&#xFF08;Aniplex&#xFF09;&#xFF0F;&#x6210;&#x4E95;&#x8C4A;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;Live2D Creative Studio&#xD7;&#x30C9;&#x30E9;&#x30A4;&#x30D6;</li>
+</ul></li>
+<li>&#x5C0F;&#x7EA2;&#x5E3D;&#x5728;&#x65C5;&#x9014;&#x4E2D;&#x5076;&#x9047;&#x5C38;&#x4F53;&#xFF0F;&#x8D64;&#x305A;&#x304D;&#x3093;&#x3001;&#x65C5;&#x306E;&#x9014;&#x4E2D;&#x3067;&#x6B7B;&#x4F53;&#x3068;&#x51FA;&#x4F1A;&#x3046;&#x3002;
+<ul>
+<li>&#x8F7B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x9752;&#x67F3;&#x78A7;&#x4EBA;&#xFF08;&#x53CC;&#x8449;&#x6587;&#x5EAB;&#xFF0F;&#x53CC;&#x8449;&#x793E;&#x520A;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;BENTEN Film</li>
+</ul></li>
+<li>&#x5DE8;&#x4EBA;&#x5927;&#x5C0F;&#x59D0;&#xFF0F;&#x30B8;&#x30E3;&#x30A4;&#x30A2;&#x30F3;&#x30C8;&#x304A;&#x5B22;&#x69D8;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x8089;&#x6751;Q&#xFF08;&#x5C0F;&#x5B66;&#x9928;&#x300C;&#x30B5;&#x30F3;&#x30C7;&#x30FC;&#x3046;&#x3047;&#x3076;&#x308A;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x30BF;&#x30C4;&#x30CE;&#x30B3;&#x30D7;&#x30ED;</li>
+</ul></li>
+<li>&#x963F;&#x5C14;&#x5361;&#x7EB3;&#x8482;&#x4E9A;&#xFF0F;&#x30A2;&#x30EB;&#x30AB;&#x30CA;&#x30C7;&#x30A3;&#x30A2;
+<ul>
+<li>&#x539F;&#x521B;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x30B3;&#x30C8;&#x30D6;&#x30AD;&#x30E4;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x6A2A;&#x6D5C;&#x30A2;&#x30CB;&#x30E1;&#x30FC;&#x30B7;&#x30E7;&#x30F3;&#x30E9;&#x30DC;</li>
+</ul></li>
+<li>&#x65E2;&#x7136;&#x8981;&#x753B;&#x604B;&#x7231;&#x6F2B;&#x753B;&#xFF0F;&#x63CF;&#x304F;&#x306A;&#x308B;&#x3046;&#x3048;&#x306F;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x9AD8;&#x7551;&#x5F13;&#xFF0F;&#x4F5C;&#x753B;&#xFF1A;&#x84B2;&#x5915;&#x4E8C;&#xFF08;&#x767D;&#x6CC9;&#x793E;&#x300C;&#x30E4;&#x30F3;&#x30B0;&#x30A2;&#x30CB;&#x30DE;&#x30EB;&#x300D;&#x300C;&#x30E4;&#x30F3;&#x30B0;&#x30A2;&#x30CB;&#x30DE;&#x30EB;Web&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;ROLL2</li>
+</ul></li>
+<li>&#x4F60;&#x662F;&#x5730;&#x96F7;&#x5417;&#xFF1F;&#x5730;&#x539F;&#x540C;&#x5B66;&#xFF0F;&#x5730;&#x96F7;&#x306A;&#x3093;&#x3067;&#x3059;&#x304B;&#xFF1F;&#x5730;&#x539F;&#x3055;&#x3093;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x308A;&#x3087;&#x3093;&#xFF08;GANMA!&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;SynergySP</li>
+</ul></li>
+<li>&#x8759;&#x8760;&#x6740;&#x624B;&#xFF0F;MURCI&#xC9;LAGO -&#x30E0;&#x30EB;&#x30B7;&#x30A8;&#x30E9;&#x30B4;-
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x3088;&#x3057;&#x3080;&#x3089;&#x304B;&#x306A;&#xFF08;&#x30B9;&#x30AF;&#x30A6;&#x30A7;&#x30A2;&#x30FB;&#x30A8;&#x30CB;&#x30C3;&#x30AF;&#x30B9;&#x300C;&#x30E4;&#x30F3;&#x30B0;&#x30AC;&#x30F3;&#x30AC;&#x30F3;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x30B5;&#x30C6;&#x30E9;&#x30A4;&#x30C8;&#xD7;&#x30B9;&#x30C6;&#x30A4;&#x30D7;&#x30EB;&#x30A8;&#x30F3;&#x30BF;&#x30C6;&#x30A4;&#x30F3;&#x30E1;&#x30F3;&#x30C8;</li>
+</ul></li>
+<li>&#x795D;&#x798F;&#xFF0F;&#x30D6;&#x30EC;&#x30B9;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x5712;&#x5C71;&#x3086;&#x304D;&#x306E;&#xFF08;&#x8B1B;&#x8AC7;&#x793E;&#x300C;&#x6708;&#x520A;&#x5C11;&#x5E74;&#x30B7;&#x30EA;&#x30A6;&#x30B9;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;A-1 Pictures</li>
+</ul></li>
+<li>&#x4E00;&#x5F0F;&#x5C0F;&#x59D0;&#x60F3;&#x4E86;&#x89E3;&#x604B;&#x7231;&#x3002;&#xFF0F;&#x4E00;&#x5F0F;&#x3055;&#x3093;&#x306F;&#x604B;&#x3092;&#x77E5;&#x308A;&#x305F;&#x3044;&#x3002;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x3042;&#x3089;&#x3089;&#x304E;&#x3042;&#x3086;&#x306D;&#xFF08;KADOKAWA&#x300C;&#x6708;&#x520A;&#x5C11;&#x5E74;&#x30A8;&#x30FC;&#x30B9;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x4F5C;&#x697D;&#x30AF;&#x30EA;&#x30A8;&#x30A4;&#x30C8;</li>
+</ul></li>
+<li>&#x7B14;&#x3001;&#x624B;&#x94D0;&#x548C;&#x4E8B;&#x5B9E;&#x5A5A;&#xFF0F;&#x30DA;&#x30F3;&#x3068;&#x624B;&#x9320;&#x3068;&#x4E8B;&#x5B9F;&#x5A5A;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x6939;&#x6728;&#x4F38;&#x4E00;&#xFF0F;&#x6F2B;&#x753B;&#xFF1A;&#x30AC;&#x30B9;&#x5C71;&#x30BF;&#x30F3;&#x30AF;&#xFF08;&#x767D;&#x6CC9;&#x793E;&#x300C;&#x30E4;&#x30F3;&#x30B0;&#x30A2;&#x30CB;&#x30DE;&#x30EB;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;EMT&#x30B9;&#x30AF;&#x30A8;&#x30A2;&#x30FC;&#x30C9;</li>
+</ul></li>
+<li>&#x4F24;&#x53E3;&#x4E0E;&#x7EF7;&#x5E26;&#xFF0F;&#x50B7;&#x53E3;&#x3068;&#x5305;&#x5E2F;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x4E03;&#x4E95;&#x6D77;&#x661F;&#xFF08;&#x8B1B;&#x8AC7;&#x793E;&#x300C;&#x6708;&#x30DE;&#x30AC;&#x57FA;&#x5730;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;J.C.STAFF</li>
+</ul></li>
+<li>&#x5F02;&#x4E16;&#x754C;&#x73A9;&#x5BB6; &#x2015;&#x7528;HP1&#x8FDB;&#x884C;&#x6700;&#x5F3A;&#x6700;&#x5FEB;&#x7684;&#x8FF7;&#x5BAB;&#x653B;&#x7565;&#x2015;&#xFF0F;&#x7570;&#x4E16;&#x754C;&#x30DE;&#x30F3;&#x30C1;&#x30AD;&#x30F3;
+&#x2015;HP1&#x306E;&#x307E;&#x307E;&#x3067;&#x6700;&#x5F37;&#x6700;&#x901F;&#x30C0;&#x30F3;&#x30B8;&#x30E7;&#x30F3;&#x653B;&#x7565;&#x2015;
+<ul>
+<li>&#x6F2B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x5FD7;&#x745E;&#x7950;&#xFF0F;&#x6F2B;&#x753B;&#xFF1A;&#x9752;&#x6850;&#x826F;&#xFF08;&#x8B1B;&#x8AC7;&#x793E;&#x300C;&#x6C34;&#x66DC;&#x65E5;&#x306E;&#x30B7;&#x30EA;&#x30A6;&#x30B9;&#x300D;&#x9023;&#x8F09;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x30C7;&#x30E5;&#x30E9;&#x30F3;&#x30C0;&#x30EB;</li>
+</ul></li>
+<li>&#x5F02;&#x4E16;&#x754C;&#x8F6C;&#x751F;&#x9A9A;&#x52A8;&#x8BB0;&#xFF0F;&#x7570;&#x4E16;&#x754C;&#x8EE2;&#x751F;&#x9A12;&#x52D5;&#x8A18;
+<ul>
+<li>&#x8F7B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x9AD8;&#x898B;&#x6881;&#x5DDD;&#xFF0F;&#x539F;&#x4F5C;&#x63D2;&#x753B;&#xFF1A;&#x308A;&#x308A;&#x3093;&#x3089;&#xFF0F;&#x6F2B;&#x753B;&#xFF1A;&#x307B;&#x306E;&#x3058;&#xFF08;&#x30A2;&#x30EB;&#x30D5;&#x30A1;&#x30DD;&#x30EA;&#x30B9;&#x520A;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x30B9;&#x30BF;&#x30B8;&#x30AA;&#x30C7;&#x30A3;&#x30FC;&#x30F3;</li>
+</ul></li>
+<li>&#x6B8B;&#x6708;&#x4E0B;&#x7684;&#x6885;&#x8D5B;&#x5FB7;&#x65AF;
+&#xFF5E;&#x8F6C;&#x751F;&#x6210;&#x5438;&#x8840;&#x9B3C;&#x8D35;&#x65CF;&#x5374;&#x9762;&#x4E34;&#x88AB;&#x629B;&#x5F03;&#x7684;&#x547D;&#x8FD0;&#xFF0C;&#x6240;&#x4EE5;&#x6211;&#x8981;&#x5236;&#x9738;&#x5730;&#x4E0B;&#x57CE;&#xFF5E;&#xFF0F;&#x6B20;&#x3051;&#x305F;&#x6708;&#x306E;&#x30E1;&#x30EB;&#x30BB;&#x30C7;&#x30B9;&#xFF5E;&#x5438;&#x8840;&#x9B3C;&#x306E;&#x8CB4;&#x65CF;&#x306B;&#x8EE2;&#x751F;&#x3057;&#x305F;&#x3051;&#x3069;&#x6368;&#x3066;&#x3089;&#x308C;&#x305D;&#x3046;&#x306A;&#x306E;&#x3067;&#x30C0;&#x30F3;&#x30B8;&#x30E7;&#x30F3;&#x3092;&#x5236;&#x8987;&#x3059;&#x308B;&#xFF5E;
+<ul>
+<li>&#x8F7B;&#x6539;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;&#x708E;&#x982D;&#xFF0F;&#x539F;&#x4F5C;&#x63D2;&#x753B;&#xFF1A;KeG&#xFF0F;&#x6F2B;&#x753B;&#xFF1A;&#x6C5F;&#x6238;&#x5C4B;&#x307D;&#x3061;&#xFF08;TO&#x30D6;&#x30C3;&#x30AF;&#x30B9;&#x520A;&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;&#x30C6;&#x30C7;&#x30A3;&#x30FC;</li>
+</ul></li>
+</ul>
+<h2 id="&#x6B27;&#x7F8E;&#x52A8;&#x753B;">&#x6B27;&#x7F8E;&#x52A8;&#x753B;</h2>
+<h3 id="&#x5F53;&#x5B63;&#x8FFD;&#x756A;-1">&#x5F53;&#x5B63;&#x8FFD;&#x756A;</h3>
+<ul>
+<li>&#x5E38;&#x89C1;&#x526F;&#x4F5C;&#x7528; &#x7B2C;&#x4E8C;&#x5B63;&#xFF0F;Common Side Effects Season 2
+<ul>
+<li>&#x539F;&#x521B;</li>
+<li>&#x539F;&#x4F5C;&#xFF1A;Joe Bennett&#x3001;Steve Hely&#xFF08;Adult Swim&#xFF09;</li>
+<li>&#x52A8;&#x753B;&#x5236;&#x4F5C;&#xFF1A;Bandera&#x3001;Green Street Pictures</li>
+</ul></li>
+</ul>
+</body>
+</html>
